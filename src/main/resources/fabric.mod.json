@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "potionwarning",
+	"version": "${version}",
+	"name": "Potion Warning",
+	"description": "Shows a small warning near your crosshair when a beneficial potion effect (Strength, Speed, Fire Resistance, Invisibility...) is about to run out. Client-side only.",
+	"authors": [],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.potionwarning.PotionWarningClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
